@@ -7,6 +7,7 @@
   et le fond des cartes avec --surface-color. Change ces valeurs pour changer toute la page.
   Les textes sont des propositions à reformuler avec tes mots.
 -->
+<title>VEILLE - ALLAMA</title>
 <main id="main">
   <section id="veille" class="section" data-bs-theme="dark" aria-labelledby="veille-titre"
            style="--bs-primary-rgb: 19, 135, 193; --bs-link-color-rgb: 79, 176, 224; --bs-link-hover-color-rgb: 19, 135, 193; --bs-body-bg: var(--surface-color, #141f26);">
