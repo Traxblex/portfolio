@@ -13,8 +13,6 @@ if (!isset($baseUrl)) {
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <meta name="description" content="Portfolio d'ALLAMA CAMARA, développeur web BTS SIO SLAM">
   <meta name="keywords" content="portfolio, développeur web, BTS SIO SLAM, PHP, JavaScript">
-  <title>Portfolio- ALLAMA</title>
-
   <!-- Favicons -->
  <link rel="shortcut icon" href="public/assets/img/favico.png" type="image/x-icon">
   <link href="public/assets/img/appl-touch-icon.png" rel="apple-touch-icon">
