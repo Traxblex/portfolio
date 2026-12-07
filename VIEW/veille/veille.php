@@ -49,6 +49,101 @@
           <article class="card h-100 border-primary-subtle shadow-sm">
             <div class="card-body d-flex flex-column gap-2">
               <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <time datetime="2026-12-02" class="small fw-semibold opacity-75"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>2 déc. 2026</time>
+                <span class="badge rounded-pill text-bg-primary"><i class="bi bi-shield-lock me-1" aria-hidden="true"></i>Sécurité</span>
+              </div>
+              <h4 class="card-title h6 fw-bold mb-0">Dix failles en deux semaines, surtout dans la validation</h4>
+              <p class="card-text small mb-0">
+                Entre le 18 novembre et le 2 décembre, Laravel a publié dix avis de sécurité. Plusieurs visent les règles
+                de validation : <code>distinct</code> sur un grand tableau ou <code>multiple_of</code> avec un nombre à
+                exposant démesuré peuvent bloquer le serveur. Les derniers correctifs sont dans Laravel 12.75.0 et 13.45.0.
+              </p>
+              <details class="border-top border-secondary-subtle pt-2">
+                <summary class="small fw-semibold text-primary">Ce que j'en retiens</summary>
+                <p class="small mt-2 mb-0">
+                  La validation ne suffit pas à protéger : je mets à jour, et je borne les champs numériques avec
+                  <code>bail|numeric|min:…|max:…</code> pour arrêter les valeurs absurdes tout de suite.
+                </p>
+              </details>
+              <a class="small mt-auto" href="https://github.com/laravel/framework/security/advisories" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> Avis de sécurité GitHub</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 border-primary-subtle shadow-sm">
+            <div class="card-body d-flex flex-column gap-2">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <time datetime="2026-12-01" class="small fw-semibold opacity-75"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>1er déc. 2026</time>
+                <span class="badge rounded-pill text-bg-primary"><i class="bi bi-lightning-charge me-1" aria-hidden="true"></i>Écosystème</span>
+              </div>
+              <h4 class="card-title h6 fw-bold mb-0">Laravel Rust, Converse et Agent Kit</h4>
+              <p class="card-text small mb-0">
+                Taylor Otwell annonce Laravel Rust, un framework web en Rust présenté comme une évolution de Laravel :
+                performances, typage, concurrence asynchrone. Le même jour sortent Converse (des bots pour Slack, Telegram
+                ou GitHub) et Agent Kit, un kit de départ pour créer des agents IA.
+              </p>
+              <details class="border-top border-secondary-subtle pt-2">
+                <summary class="small fw-semibold text-primary">Ce que j'en retiens</summary>
+                <p class="small mt-2 mb-0">
+                  Pour Laravel Rust, ni version ni date de sortie : je suis le sujet sans rien changer à mes projets PHP.
+                </p>
+              </details>
+              <a class="small mt-auto" href="https://laravel-news.com/laravel-reimagined" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> Laravel News</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 border-primary-subtle shadow-sm">
+            <div class="card-body d-flex flex-column gap-2">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <time datetime="2026-11-19" class="small fw-semibold opacity-75"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>19 nov. 2026</time>
+                <span class="badge rounded-pill text-bg-primary"><i class="bi bi-rocket-takeoff me-1" aria-hidden="true"></i>Versions</span>
+              </div>
+              <h4 class="card-title h6 fw-bold mb-0">PHP 8.6 est sorti, Laravel 13.44 le prend en charge</h4>
+              <p class="card-text small mb-0">
+                Au programme : application partielle de fonctions, fonction <code>clamp()</code>, classe
+                <code>Duration</code> et valeurs par défaut pour les propriétés <code>readonly</code>. Laravel supporte
+                PHP 8.6 depuis la version 13.44, sortie le 25 novembre.
+              </p>
+              <details class="border-top border-secondary-subtle pt-2">
+                <summary class="small fw-semibold text-primary">Ce que j'en retiens</summary>
+                <p class="small mt-2 mb-0">Avant de changer de version de PHP, je vérifie que mon projet et ses dépendances la supportent.</p>
+              </details>
+              <a class="small mt-auto" href="https://www.php.net/releases/8.6/" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> php.net</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 border-primary-subtle shadow-sm">
+            <div class="card-body d-flex flex-column gap-2">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <time datetime="2026-11-03" class="small fw-semibold opacity-75"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>3 nov. 2026</time>
+                <span class="badge rounded-pill text-bg-primary"><i class="bi bi-box-seam me-1" aria-hidden="true"></i>Outils</span>
+              </div>
+              <h4 class="card-title h6 fw-bold mb-0">Composer 2.11 : attendre avant d'installer une nouvelle version</h4>
+              <p class="card-text small mb-0">
+                La politique «&nbsp;cooldown&nbsp;» fait ignorer à <code>composer update</code> les versions publiées
+                depuis moins d'une durée choisie, par exemple 7 jours. Elle est désactivée par défaut et se règle dans
+                <code>composer.json</code>.
+              </p>
+              <details class="border-top border-secondary-subtle pt-2">
+                <summary class="small fw-semibold text-primary">Ce que j'en retiens</summary>
+                <p class="small mt-2 mb-0">
+                  Si un paquet piégé est publié, ce délai laisse le temps qu'il soit repéré avant d'arriver dans mon projet.
+                </p>
+              </details>
+              <a class="small mt-auto" href="https://laravel-news.com/composer-2-11" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> Laravel News</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 border-primary-subtle shadow-sm">
+            <div class="card-body d-flex flex-column gap-2">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
                 <time datetime="2026-10" class="small fw-semibold opacity-75"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>Oct. 2026</time>
                 <span class="badge rounded-pill text-bg-primary"><i class="bi bi-shield-lock me-1" aria-hidden="true"></i>Sécurité</span>
               </div>
@@ -62,27 +157,6 @@
                 <p class="small mt-2 mb-0">Je mets à jour vite et je lance <code>composer audit</code>.</p>
               </details>
               <a class="small mt-auto" href="https://laravel-news.com/laravel-token-guard-auth-bypass" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> Laravel News</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="col">
-          <article class="card h-100 border-primary-subtle shadow-sm">
-            <div class="card-body d-flex flex-column gap-2">
-              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
-                <time datetime="2026-03-17" class="small fw-semibold opacity-75"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>17 mars 2026</time>
-                <span class="badge rounded-pill text-bg-primary"><i class="bi bi-rocket-takeoff me-1" aria-hidden="true"></i>Versions</span>
-              </div>
-              <h4 class="card-title h6 fw-bold mb-0">Laravel 13 : PHP 8.3 minimum, support jusqu'en 2028</h4>
-              <p class="card-text small mb-0">
-                Peu de ruptures, un SDK d'IA officiel et une protection CSRF qui vérifie l'origine. Pas de version LTS :
-                Laravel 12 ne reçoit plus que des correctifs de sécurité, jusqu'au 24 février 2027.
-              </p>
-              <details class="border-top border-secondary-subtle pt-2">
-                <summary class="small fw-semibold text-primary">Ce que j'en retiens</summary>
-                <p class="small mt-2 mb-0">Pour un nouveau projet, je pars sur Laravel 13 : sécurité assurée jusqu'en mars 2028.</p>
-              </details>
-              <a class="small mt-auto" href="https://laravel.com/docs/13.x/releases" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> Documentation Laravel</a>
             </div>
           </article>
         </div>
@@ -106,6 +180,27 @@
                 </p>
               </details>
               <a class="small mt-auto" href="https://laravel.com/blog/everything-we-announced-at-laracon-us-2026" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> Blog Laravel</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card h-100 border-primary-subtle shadow-sm">
+            <div class="card-body d-flex flex-column gap-2">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <time datetime="2026-03-17" class="small fw-semibold opacity-75"><i class="bi bi-calendar3 me-1" aria-hidden="true"></i>17 mars 2026</time>
+                <span class="badge rounded-pill text-bg-primary"><i class="bi bi-rocket-takeoff me-1" aria-hidden="true"></i>Versions</span>
+              </div>
+              <h4 class="card-title h6 fw-bold mb-0">Laravel 13 : PHP 8.3 minimum, support jusqu'en 2028</h4>
+              <p class="card-text small mb-0">
+                Peu de ruptures, un SDK d'IA officiel et une protection CSRF qui vérifie l'origine. Pas de version LTS :
+                Laravel 12 ne reçoit plus que des correctifs de sécurité, jusqu'au 24 février 2027.
+              </p>
+              <details class="border-top border-secondary-subtle pt-2">
+                <summary class="small fw-semibold text-primary">Ce que j'en retiens</summary>
+                <p class="small mt-2 mb-0">Pour un nouveau projet, je pars sur Laravel 13 : sécurité assurée jusqu'en mars 2028.</p>
+              </details>
+              <a class="small mt-auto" href="https://laravel.com/docs/13.x/releases" target="_blank" rel="noopener noreferrer"><i class="bi bi-link-45deg" aria-hidden="true"></i> Documentation Laravel</a>
             </div>
           </article>
         </div>
@@ -138,10 +233,12 @@
       <!-- À ADAPTER : remplace bi-square par bi-check-square-fill quand c'est fait. -->
       <ul class="list-group mb-4">
         <li class="list-group-item d-flex gap-2"><i class="bi bi-square text-primary" aria-hidden="true"></i>Installer Laravel 13 en local et refaire une petite fonctionnalité de mon portfolio pour la comparer à mon MVC maison.</li>
-        <li class="list-group-item d-flex gap-2"><i class="bi bi-square text-primary" aria-hidden="true"></i><span>Lancer <code>composer audit</code> et mettre à jour <code>laravel/framework</code> régulièrement.</span></li>
+        <li class="list-group-item d-flex gap-2"><i class="bi bi-square text-primary" aria-hidden="true"></i><span>Lancer <code>composer audit</code> et garder <code>laravel/framework</code> au moins en 13.45.0 (ou 12.75.0).</span></li>
+        <li class="list-group-item d-flex gap-2"><i class="bi bi-square text-primary" aria-hidden="true"></i><span>Activer le <code>cooldown</code> de Composer 2.11 dans mes projets.</span></li>
+        <li class="list-group-item d-flex gap-2"><i class="bi bi-square text-primary" aria-hidden="true"></i>Tester mon portfolio sous PHP 8.6.</li>
         <li class="list-group-item d-flex gap-2"><i class="bi bi-square text-primary" aria-hidden="true"></i>Tester le déploiement de ce projet sur HebMat et le comparer à Laravel Cloud.</li>
       </ul>
-      <p class="small opacity-75 mb-0">Page mise à jour au fil de ma veille. Dernière mise à jour : novembre 2026.</p>
+      <p class="small opacity-75 mb-0">Page mise à jour au fil de ma veille. Dernière mise à jour : décembre 2026.</p>
 
     </div>
   </section>
