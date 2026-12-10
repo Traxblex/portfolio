@@ -184,6 +184,24 @@
             </div>
           </div>
 
+          <!-- 10 : FoodFinder -->
+          <div class="col-lg-4 col-md-6 isotope-item filter-ecole">
+            <div class="projet-card h-100 d-flex flex-column">
+              <div class="projet-img" style="height:220px;overflow:hidden;">
+                <img src="<?= $baseUrl ?>public/assets/img/projets/foodfinder.png" alt="FoodFinder" style="width:100%;height:100%;object-fit:cover;object-position:left top;" onerror="this.onerror=null;this.src='<?= $baseUrl ?>public/assets/img/profile-square-11.png'">
+                <div class="projet-overlay">
+                  <a href="<?= $baseUrl ?>public/assets/img/projets/foodfinder.png" class="glightbox projet-lightbox" title="FoodFinder"><i class="bi bi-zoom-in"></i></a>
+                  <a href="index.php?page=projet_detail&id=10" class="projet-details-link" title="Voir les détails"><i class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+              <div class="projet-info d-flex flex-column flex-grow-1 p-3">
+                <h4>FoodFinder</h4>
+                <p class="flex-grow-1">Application pour trouver où manger près du campus selon son budget : carte des restos, roulette, favoris et votes de groupe.</p>
+                <div class="projet-tags mt-auto"><span>École</span><span>Groupe</span></div>
+              </div>
+            </div>
+          </div>
+
         </div><!-- /.isotope-container -->
       </div><!-- /.isotope-layout -->
     </div><!-- /.container -->

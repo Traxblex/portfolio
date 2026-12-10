@@ -186,7 +186,28 @@ $projets = [
             'Un sous-domaine par application (par exemple portfolio.apps.hebmat.allamacamara.fr)',
             'Une base de données dédiée et isolée pour chaque site',
             'Tableau de bord : vue d\'ensemble des projets (en ligne, en cours, à vérifier) et accès aux journaux',
-            'Infrastructure automatisée avec Ansible sur un cluster Docker Swarm (un nœud manager et un nœud worker)' 
+            'Infrastructure automatisée avec Ansible sur un cluster Docker Swarm (un nœud manager et un nœud worker)'
+        ]
+      ],
+      10 => [
+        'titre'          => 'FoodFinder',
+        'categorie'      => 'École',
+        'type'           => 'Projet de groupe (PPE)',
+        'date'           => 'Décembre 2026',
+        'technologies'   => ['PHP', 'MySQL', 'PDO', 'Tailwind CSS', 'JavaScript', 'MapLibre', 'OpenStreetMap'],
+        'image'          => 'projets/foodfinder.png',
+        'github'         => 'https://github.com/IKA-PPE/ppe.git',
+        'live'           => 'https://foodfinder.allamacamara.fr',
+        'description'    => 'FoodFinder est une application web qui aide les étudiants à trouver où manger autour de leur campus sans dépasser leur budget. L\'étudiant fixe un budget mensuel, enregistre ses dépenses et voit chaque jour combien il peut encore dépenser. Une carte affiche les restaurants proches avec leur prix moyen, et une roulette choisit un restaurant quand on n\'arrive pas à se décider.',
+        'challenge'      => 'Il fallait réunir plusieurs besoins dans une même interface : le suivi du budget, la recherche de restaurants sur une carte, les favoris notés et la décision à plusieurs. Les groupes devaient rester réservés aux étudiants d\'un même établissement, et la roulette devait tenir compte des préférences de chacun.',
+        'solution'       => 'Nous avons construit l\'application en PHP avec une architecture MVC et une base MySQL interrogée par des requêtes préparées PDO. La carte utilise MapLibre avec les fonds OpenFreeMap, et les restaurants proches sont récupérés depuis OpenStreetMap via l\'API Overpass. L\'interface est réalisée avec Tailwind CSS. La roulette donne plus de poids aux favoris les mieux notés.',
+        'fonctionnalites'=> [
+            'Suivi du budget mensuel et des dépenses, avec un montant conseillé par jour',
+            'Carte des restaurants proches du campus avec filtres (halal, prix, ouvert)',
+            'Roulette pour tirer un restaurant au hasard, pondérée par les favoris',
+            'Favoris notés de 1 à 5 et export de la liste en PDF',
+            'Groupes par établissement avec vote pour choisir où manger',
+            'Comptes sécurisés avec mot de passe oublié par e-mail'
         ]
       ],
 ];
